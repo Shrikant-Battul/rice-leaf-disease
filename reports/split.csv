@@ -1,0 +1,120 @@
+file,label,strata,dup_group,split,fold
+DSC_0365.JPG,Bacterial leaf blight,Bacterial leaf blight | big,0,dev,4
+DSC_0366.jpg,Bacterial leaf blight,Bacterial leaf blight | big,1,dev,4
+DSC_0367.JPG,Bacterial leaf blight,Bacterial leaf blight | big,2,dev,2
+DSC_0370.jpg,Bacterial leaf blight,Bacterial leaf blight | big,3,dev,1
+DSC_0372.JPG,Bacterial leaf blight,Bacterial leaf blight | big,4,test,-1
+DSC_0373.JPG,Bacterial leaf blight,Bacterial leaf blight | big,5,dev,1
+DSC_0374.JPG,Bacterial leaf blight,Bacterial leaf blight | big,6,dev,3
+DSC_0375.JPG,Bacterial leaf blight,Bacterial leaf blight | big,2,dev,2
+DSC_0376.JPG,Bacterial leaf blight,Bacterial leaf blight | big,7,dev,0
+DSC_0377.JPG,Bacterial leaf blight,Bacterial leaf blight | big,8,test,-1
+DSC_0378.JPG,Bacterial leaf blight,Bacterial leaf blight | big,9,dev,2
+DSC_0379.JPG,Bacterial leaf blight,Bacterial leaf blight | big,10,dev,0
+DSC_0380.JPG,Bacterial leaf blight,Bacterial leaf blight | big,11,dev,1
+DSC_0381.JPG,Bacterial leaf blight,Bacterial leaf blight | big,12,test,-1
+DSC_0382.JPG,Bacterial leaf blight,Bacterial leaf blight | big,13,dev,4
+DSC_0383.JPG,Bacterial leaf blight,Bacterial leaf blight | big,14,dev,2
+DSC_0384.JPG,Bacterial leaf blight,Bacterial leaf blight | big,15,test,-1
+DSC_0385.jpg,Bacterial leaf blight,Bacterial leaf blight | big,16,dev,1
+DSC_0386.JPG,Bacterial leaf blight,Bacterial leaf blight | big,17,dev,3
+DSC_0388.JPG,Bacterial leaf blight,Bacterial leaf blight | big,18,dev,4
+DSC_0389.JPG,Bacterial leaf blight,Bacterial leaf blight | big,19,dev,3
+DSC_0390.JPG,Bacterial leaf blight,Bacterial leaf blight | big,20,dev,1
+DSC_0392.JPG,Bacterial leaf blight,Bacterial leaf blight | big,21,dev,0
+DSC_0393.JPG,Bacterial leaf blight,Bacterial leaf blight | big,22,dev,1
+DSC_0395.JPG,Bacterial leaf blight,Bacterial leaf blight | big,23,dev,0
+DSC_0396.JPG,Bacterial leaf blight,Bacterial leaf blight | big,24,dev,4
+DSC_0397.JPG,Bacterial leaf blight,Bacterial leaf blight | big,25,dev,2
+DSC_0398.JPG,Bacterial leaf blight,Bacterial leaf blight | big,26,test,-1
+DSC_0399.JPG,Bacterial leaf blight,Bacterial leaf blight | big,27,test,-1
+DSC_0400.JPG,Bacterial leaf blight,Bacterial leaf blight | big,28,dev,4
+DSC_0401.JPG,Bacterial leaf blight,Bacterial leaf blight | big,29,dev,2
+DSC_0402.JPG,Bacterial leaf blight,Bacterial leaf blight | big,30,dev,3
+DSC_0403.JPG,Bacterial leaf blight,Bacterial leaf blight | big,31,dev,1
+DSC_0404.JPG,Bacterial leaf blight,Bacterial leaf blight | big,32,dev,1
+DSC_0405.JPG,Bacterial leaf blight,Bacterial leaf blight | big,33,dev,3
+DSC_0406.JPG,Bacterial leaf blight,Bacterial leaf blight | big,34,dev,3
+DSC_0700.jpg,Bacterial leaf blight,Bacterial leaf blight | big,35,dev,4
+DSC_0701.jpg,Bacterial leaf blight,Bacterial leaf blight | big,36,dev,0
+DSC_0702.jpg,Bacterial leaf blight,Bacterial leaf blight | big,37,dev,2
+DSC_0703.JPG,Bacterial leaf blight,Bacterial leaf blight | big,38,test,-1
+DSC_0100.jpg,Brown spot,Brown spot | small,39,dev,4
+DSC_0101.jpg,Brown spot,Brown spot | small,40,dev,2
+DSC_0104.jpg,Brown spot,Brown spot | small,41,test,-1
+DSC_0105.jpg,Brown spot,Brown spot | small,42,dev,4
+DSC_0106.jpg,Brown spot,Brown spot | small,43,dev,1
+DSC_0107.jpg,Brown spot,Brown spot | small,44,dev,3
+DSC_0108.jpg,Brown spot,Brown spot | small,45,dev,4
+DSC_0109.jpg,Brown spot,Brown spot | small,46,test,-1
+DSC_0110.jpg,Brown spot,Brown spot | small,47,test,-1
+DSC_0111.jpg,Brown spot,Brown spot | small,48,dev,2
+DSC_0112.jpg,Brown spot,Brown spot | small,49,dev,4
+DSC_0113.jpg,Brown spot,Brown spot | small,50,dev,0
+DSC_0114.jpg,Brown spot,Brown spot | small,51,dev,3
+DSC_0115.jpg,Brown spot,Brown spot | small,52,dev,1
+DSC_0116.jpg,Brown spot,Brown spot | small,53,dev,1
+DSC_0117.jpg,Brown spot,Brown spot | small,54,dev,0
+DSC_0118.jpg,Brown spot,Brown spot | small,55,test,-1
+DSC_0119.jpg,Brown spot,Brown spot | small,56,dev,2
+DSC_0121.jpg,Brown spot,Brown spot | small,57,dev,4
+DSC_0292.JPG,Brown spot,Brown spot | big,58,test,-1
+DSC_0295.JPG,Brown spot,Brown spot | big,59,dev,3
+DSC_0296.jpg,Brown spot,Brown spot | big,60,dev,0
+DSC_0299.JPG,Brown spot,Brown spot | big,61,dev,1
+DSC_0300.JPG,Brown spot,Brown spot | big,61,dev,1
+DSC_0301.JPG,Brown spot,Brown spot | big,62,dev,2
+DSC_0302.JPG,Brown spot,Brown spot | big,63,dev,3
+DSC_0303.JPG,Brown spot,Brown spot | big,64,dev,4
+DSC_0304.JPG,Brown spot,Brown spot | big,65,dev,0
+DSC_0305.JPG,Brown spot,Brown spot | big,66,test,-1
+DSC_0306.JPG,Brown spot,Brown spot | big,67,test,-1
+DSC_0307.JPG,Brown spot,Brown spot | big,68,dev,0
+DSC_0323.JPG,Brown spot,Brown spot | big,69,test,-1
+DSC_0324.JPG,Brown spot,Brown spot | big,70,dev,2
+DSC_0325.JPG,Brown spot,Brown spot | big,71,dev,3
+DSC_0329.jpg,Brown spot,Brown spot | big,72,dev,0
+DSC_0332.JPG,Brown spot,Brown spot | big,73,test,-1
+DSC_0333.JPG,Brown spot,Brown spot | big,74,dev,2
+DSC_0337.JPG,Brown spot,Brown spot | big,75,dev,1
+DSC_0391.jpg,Brown spot,Brown spot | big,76,dev,4
+DSC_0394.jpg,Brown spot,Brown spot | big,77,test,-1
+DSC_0293.JPG,Leaf smut,Leaf smut | big,78,dev,2
+DSC_0308.JPG,Leaf smut,Leaf smut | big,79,dev,1
+DSC_0309.JPG,Leaf smut,Leaf smut | big,80,dev,0
+DSC_0310.JPG,Leaf smut,Leaf smut | big,81,dev,2
+DSC_0312.JPG,Leaf smut,Leaf smut | big,82,dev,3
+DSC_0313.JPG,Leaf smut,Leaf smut | big,83,dev,3
+DSC_0314.JPG,Leaf smut,Leaf smut | big,84,test,-1
+DSC_0315.jpg,Leaf smut,Leaf smut | big,85,dev,0
+DSC_0316.JPG,Leaf smut,Leaf smut | big,86,dev,3
+DSC_0317.JPG,Leaf smut,Leaf smut | big,87,dev,4
+DSC_0318.JPG,Leaf smut,Leaf smut | big,88,test,-1
+DSC_0319.jpg,Leaf smut,Leaf smut | big,89,dev,1
+DSC_0320.JPG,Leaf smut,Leaf smut | big,81,dev,2
+DSC_0321.JPG,Leaf smut,Leaf smut | big,81,dev,2
+DSC_0322.jpg,Leaf smut,Leaf smut | big,90,test,-1
+DSC_0327.JPG,Leaf smut,Leaf smut | big,91,dev,4
+DSC_0328.jpg,Leaf smut,Leaf smut | big,92,dev,0
+DSC_0330.jpg,Leaf smut,Leaf smut | big,93,dev,2
+DSC_0331.JPG,Leaf smut,Leaf smut | big,94,dev,1
+DSC_0335.JPG,Leaf smut,Leaf smut | big,95,dev,2
+DSC_0336.jpg,Leaf smut,Leaf smut | big,96,dev,0
+DSC_0338.JPG,Leaf smut,Leaf smut | big,97,dev,1
+DSC_0339.jpg,Leaf smut,Leaf smut | big,98,test,-1
+DSC_0500.jpg,Leaf smut,Leaf smut | small,99,dev,3
+DSC_0501.jpg,Leaf smut,Leaf smut | small,100,dev,4
+DSC_0502.jpg,Leaf smut,Leaf smut | small,101,dev,0
+DSC_0503.jpg,Leaf smut,Leaf smut | small,102,dev,2
+DSC_0504.jpg,Leaf smut,Leaf smut | small,103,dev,1
+DSC_0505.jpg,Leaf smut,Leaf smut | small,104,dev,3
+DSC_0506.jpg,Leaf smut,Leaf smut | small,105,test,-1
+DSC_0507.jpg,Leaf smut,Leaf smut | small,106,dev,4
+DSC_0509.jpg,Leaf smut,Leaf smut | big,107,dev,3
+DSC_0510.jpg,Leaf smut,Leaf smut | small,108,test,-1
+DSC_0511.jpg,Leaf smut,Leaf smut | small,109,dev,2
+DSC_0512.jpg,Leaf smut,Leaf smut | small,103,dev,1
+DSC_0513.jpg,Leaf smut,Leaf smut | small,110,dev,3
+DSC_0514.jpg,Leaf smut,Leaf smut | small,111,dev,2
+DSC_0515.jpg,Leaf smut,Leaf smut | small,112,dev,4
+DSC_0516.jpg,Leaf smut,Leaf smut | small,113,dev,0
