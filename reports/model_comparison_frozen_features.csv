@@ -5,10 +5,19 @@ resize (MobileNetV2 + LR),squash,0.859,0.009,0.844,0.865
 resize (MobileNetV2 + LR),wide,0.889,0.019,0.865,0.927
 resize (MobileNetV2 + LR),pad,0.841,0.014,0.823,0.875
 resize (MobileNetV2 + LR),tiles,0.859,0.019,0.823,0.875
+backbone (wide + LR),MobileNetV2,0.889,0.019,0.865,0.927
+backbone (wide + LR),ResNet50,0.874,0.018,0.844,0.906
+backbone (wide + LR),VGG16,0.79,0.035,0.74,0.844
+backbone (wide + LR),DenseNet121,0.839,0.026,0.792,0.875
 backbone (tiles + LR),MobileNetV2,0.859,0.019,0.823,0.875
 backbone (tiles + LR),ResNet50,0.865,0.025,0.802,0.885
 backbone (tiles + LR),VGG16,0.817,0.014,0.802,0.844
 backbone (tiles + LR),DenseNet121,0.846,0.023,0.792,0.865
+classifier (MobileNetV2 wide),Logistic regression (C=0.1),0.889,0.019,0.865,0.927
+classifier (MobileNetV2 wide),SVM linear (defaults),0.88,0.019,0.844,0.906
+classifier (MobileNetV2 wide),SVM RBF (defaults),0.745,0.025,0.708,0.781
+classifier (MobileNetV2 wide),Random forest (300 trees),0.826,0.026,0.792,0.865
+classifier (MobileNetV2 wide),kNN (k=5),0.755,0.018,0.729,0.781
 classifier (MobileNetV2 tiles),Logistic regression (C=0.1),0.859,0.019,0.823,0.875
 classifier (MobileNetV2 tiles),SVM linear (defaults),0.865,0.021,0.823,0.896
 classifier (MobileNetV2 tiles),SVM RBF (defaults),0.807,0.025,0.771,0.833
