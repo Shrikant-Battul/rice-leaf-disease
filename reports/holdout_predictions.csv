@@ -1,0 +1,24 @@
+file,label,strata,pred,confidence,correct
+DSC_0372.JPG,Bacterial leaf blight,Bacterial leaf blight | big,Bacterial leaf blight,0.993,True
+DSC_0377.JPG,Bacterial leaf blight,Bacterial leaf blight | big,Bacterial leaf blight,0.997,True
+DSC_0381.JPG,Bacterial leaf blight,Bacterial leaf blight | big,Bacterial leaf blight,0.991,True
+DSC_0384.JPG,Bacterial leaf blight,Bacterial leaf blight | big,Bacterial leaf blight,0.975,True
+DSC_0398.JPG,Bacterial leaf blight,Bacterial leaf blight | big,Bacterial leaf blight,0.946,True
+DSC_0399.JPG,Bacterial leaf blight,Bacterial leaf blight | big,Bacterial leaf blight,0.789,True
+DSC_0703.JPG,Bacterial leaf blight,Bacterial leaf blight | big,Bacterial leaf blight,0.993,True
+DSC_0104.jpg,Brown spot,Brown spot | small,Brown spot,0.829,True
+DSC_0109.jpg,Brown spot,Brown spot | small,Brown spot,1.0,True
+DSC_0110.jpg,Brown spot,Brown spot | small,Brown spot,0.999,True
+DSC_0118.jpg,Brown spot,Brown spot | small,Brown spot,0.987,True
+DSC_0292.JPG,Brown spot,Brown spot | big,Brown spot,0.534,True
+DSC_0305.JPG,Brown spot,Brown spot | big,Brown spot,0.997,True
+DSC_0306.JPG,Brown spot,Brown spot | big,Brown spot,0.864,True
+DSC_0323.JPG,Brown spot,Brown spot | big,Brown spot,0.997,True
+DSC_0332.JPG,Brown spot,Brown spot | big,Brown spot,0.987,True
+DSC_0394.jpg,Brown spot,Brown spot | big,Brown spot,0.833,True
+DSC_0314.JPG,Leaf smut,Leaf smut | big,Leaf smut,0.929,True
+DSC_0318.JPG,Leaf smut,Leaf smut | big,Leaf smut,0.996,True
+DSC_0322.jpg,Leaf smut,Leaf smut | big,Leaf smut,0.988,True
+DSC_0339.jpg,Leaf smut,Leaf smut | big,Leaf smut,0.999,True
+DSC_0506.jpg,Leaf smut,Leaf smut | small,Leaf smut,0.97,True
+DSC_0510.jpg,Leaf smut,Leaf smut | small,Leaf smut,0.967,True

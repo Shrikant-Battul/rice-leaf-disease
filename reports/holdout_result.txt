@@ -1,0 +1,1 @@
+Hold-out accuracy 23/23 = 1.000, 95% interval 0.86-1.00
